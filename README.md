@@ -93,13 +93,15 @@ Ces exports vous permettent de conserver une copie indépendante de vos activit�
 
 Pour découvrir l'application et consulter le guide utilisateur, rendez-vous sur [le site Spinovia](https://spinovia.netlify.app/).
 
-## Connecteur Spinovia -- GoldenCheetah
+## Connecteur Spinovia Gateway
 
-Un connecteur Windows indépendant permet d'importer dans Spinovia Android des activités conservées dans[GoldenCheetah](https://www.goldencheetah.org/). Il établit une liaison locale entre GoldenCheetah sur un PC Windows et Spinovia sur le téléphone, généralement via le même réseau Wi-Fi. L'import est déclenché manuellement depuis Spinovia.
+Spinovia Gateway relie Spinovia Android à un dossier de votre PC, sur votre réseau local. Il fonctionne sans compte Spinovia et sans service Internet. 
+GoldenCheetah est facultatif : il n'est nécessaire que si vous souhaitez importer des activités depuis sa bibliothèque.
 
-Le connecteur et ses instructions sont présentés dans le dépôt dédié :[Spinovia GoldenCheetah Gateway](https://github.com/codycoda/spinovia-gc-gateway).
+Il permet également d'importer dans Spinovia Android des activités conservées dans [GoldenCheetah](https://www.goldencheetah.org/). Il établit alors une liaison locale entre GoldenCheetah sur un PC Windows et Spinovia sur le téléphone via le même réseau Wi-Fi. L'import est déclenché manuellement depuis Spinovia.
+Cette partie du connecteur est un logiciel tiers indépendant. Il n'est ni affilié au projet GoldenCheetah, ni approuvé ou pris en charge par ses développeurs.
 
-Ce connecteur est un logiciel tiers indépendant. Il n'est ni affilié au projet GoldenCheetah, ni approuvé ou pris en charge par ses développeurs.
+Le connecteur et ses instructions sont présentés dans le dépôt dédié : [Spinovia Gateway](https://github.com/codycoda/spinovia-gateway).
 
 ## Aide et retours
 
